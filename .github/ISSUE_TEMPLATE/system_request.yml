@@ -1,0 +1,24 @@
+name: Request a system
+description: Ask for a Linux distribution or edition Hitch doesn't offer yet.
+labels: [enhancement]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: System and edition
+      placeholder: "elementary OS 8, Ubuntu Server, Fedora i3 Spin…"
+    validations:
+      required: true
+  - type: input
+    id: download
+    attributes:
+      label: Official download page
+      description: Hitch only installs systems from their project's own servers.
+      placeholder: "https://…"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you use it for?
+      description: Optional, but it helps us decide what to add first.

@@ -1,49 +1,38 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hitch-os/hitch/main/assets/brand/wordmark/hitch-wordmark-light.svg">
-    <img src="https://raw.githubusercontent.com/hitch-os/hitch/main/assets/brand/wordmark/hitch-wordmark-ink.svg" alt="hitch" width="220">
+    <img src="https://raw.githubusercontent.com/hitch-os/hitch/main/assets/brand/wordmark/hitch-wordmark-ink.svg" alt="hitch" width="200">
   </picture>
 </h1>
 
 <p align="center">
-  Install a full, persistent Linux system (or Windows To Go) onto USB drives or secondary internal drives — one drive or many at once — from Windows or Linux.
+  <b>A real Linux install on a USB drive, or on fifty.</b>
 </p>
 
 <p align="center">
-  <a href="https://hitch-os.github.io">Website</a> ·
-  <a href="https://github.com/hitch-os/hitch/releases/tag/v0.1.0-rc.1">Download v0.1.0-rc.1</a> ·
-  <a href="https://github.com/hitch-os/hitch/releases">All Releases</a> ·
-  <a href="https://github.com/hitch-os/hitch">Source Code</a>
+  <a href="https://hitch-os.github.io"><b>Website</b></a> ·
+  <a href="https://hitch-os.github.io/#download"><b>Download</b></a> ·
+  <a href="https://github.com/hitch-os/hitch">Source</a> ·
+  <a href="https://github.com/hitch-os/hitch/issues">Report a problem</a>
 </p>
 
----
+<p align="center">
+  <img src="https://hitch-os.github.io/assets/shots/1-system.png" alt="The Hitch app: pick a system to install" width="720">
+</p>
 
-Unlike live-USB tools, Hitch makes a **real, persistent install**: updates, apps, and files stay, and a portable drive boots on any UEFI PC. Build once and write to one drive or an entire batch in parallel, with each drive receiving its own unique identity (partition GUIDs, `machine-id`, SSH host keys, and hostname).
+**Hitch** is a free, open-source app for Windows and Linux. It puts a full, persistent system
+(Ubuntu, Fedora, Debian, Mint, Arch and seven more, or Windows To Go) onto USB drives and spare
+internal drives. It's a normal install, not a live USB, so apps, files and updates stay. Hitch
+builds the system once on your PC and writes it to up to eight drives at once, each with its own
+name, IDs and account.
 
-## Supported systems
+- **Built from official sources.** Each project's own ISO, with checksums and signatures checked. Hitch never hosts images.
+- **Boots on any UEFI PC**, with Secure Boot on for most systems, without touching that PC's disk.
+- **Boot-tested** on every system it offers, in other languages, on every change.
 
-| System | Editions | Status (boot-tested 2026-12-14) |
-|---|---|---|
-| Ubuntu | Desktop, Server | 26.10, 26.04, 24.04, 22.04 (desktop) |
-| Ubuntu flavours | Kubuntu, Xubuntu, Lubuntu, Ubuntu MATE, Budgie, Studio, Unity, Cinnamon, Edubuntu, Kylin | 26.10, 26.04 (not MATE), 24.04 |
-| Linux Mint | Cinnamon, MATE, Xfce | 22.3, 21.3 |
-| Zorin OS | Core | 18, 17 |
-| Pop!_OS | Intel/AMD, NVIDIA | 26.04, 24.04 (Secure Boot must be off) |
-| Debian, Kali Linux, Fedora, openSUSE Tumbleweed, Arch Linux, CachyOS, NixOS, Bazzite | — | Planned |
-| Windows To Go | From your own ISO | Planned |
+| Repository | What's in it |
+|---|---|
+| [`hitch`](https://github.com/hitch-os/hitch) | The app, the builder, the drive helper and the boot tests (Rust, Apache-2.0) |
+| [`hitch-os.github.io`](https://github.com/hitch-os/hitch-os.github.io) | The website |
 
-Releases not boot-tested yet are offered in the app and marked **Untested**.
-
-## Safety & privacy
-
-- **Built on your own PC:** Hitch downloads official ISOs directly from each project's servers (verifying SHA-256 checksums, and PGP signatures where signed) or uses an ISO you supply. Hitch never hosts or redistributes operating system images.
-- **System disk refusal:** A separate privileged helper (`hitch-helper`) independently re-validates every target drive and refuses the disk running your operating system.
-- **Minimal privilege:** The GUI runs unprivileged. Linux builds run rootless in a user namespace, and disk writes use `udisks2` + polkit on Linux or a dedicated UAC helper on Windows.
-- **Secure Boot & verification:** Portable installs use the UEFI removable boot path with signed shim/GRUB where supported, and every written drive is verified after flashing. Passwords only ever leave the app as hashes.
-
-## License & legal
-
-- **License:** [Apache-2.0](https://github.com/hitch-os/hitch/blob/main/LICENSE) (see [NOTICE](https://github.com/hitch-os/hitch/blob/main/NOTICE)).
-- **Trademarks:** Distribution and product names are trademarks of their respective owners. Hitch is not affiliated with or endorsed by any of them.
-
-Hitch is developed with AI assistance (Claude). All code is reviewed by the maintainers.
+<sub>Distribution and product names are trademarks of their owners; Hitch isn't affiliated with any of them. Hitch is developed with AI assistance (Claude); all code is reviewed by the maintainers.</sub>

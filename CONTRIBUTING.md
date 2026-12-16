@@ -36,6 +36,10 @@ Keep pull requests small and focused, and say what you tested (and on which OS).
 touch drive writing or the safety checks get an extra careful review: the system disk must never
 become a target, and the helper must re-check every target itself.
 
+## Maintainers
+
+- [Rakin Talukder](https://rakin-talukder.com), lead
+
 ## Ground rules
 
 - Hitch never hosts or modifies distribution images. Systems come from their projects' own servers

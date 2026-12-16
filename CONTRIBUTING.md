@@ -14,6 +14,15 @@ your hardware, reporting a bug clearly or improving the wording on the website a
 - **Translate or reword.** Typos and clearer wording on the website or in the app are welcome as
   pull requests.
 
+## Want to contribute code? Get in touch first
+
+Before you start on a pull request, reach out with your idea. Tell us what you'd like to build or fix, and include a link to your portfolio or GitHub profile so we can get to know your work.
+
+- Reach the lead, [Rakin Talukder](https://rakin-talukder.com), through his website, or
+- Open an [Idea or feature request](https://github.com/hitch-os/hitch/issues/new/choose) and mention that you'd like to work on it.
+
+This saves you from building something that overlaps with work in progress, and lets us point you to the right part of the code. Small fixes like typos don't need this step.
+
 ## Working on the code
 
 Hitch is a Rust workspace. See the [README's developer section](https://github.com/hitch-os/hitch#for-developers)

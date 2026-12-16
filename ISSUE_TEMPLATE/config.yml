@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Questions and how-tos
-    url: https://hitch-os.github.io/#faq
-    about: Common questions about live USBs, Secure Boot, drive speed and accounts.
-  - name: Report a security problem
-    url: https://github.com/hitch-os/hitch/security/advisories/new
-    about: Please report vulnerabilities privately, not as a public issue.

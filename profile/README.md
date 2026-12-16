@@ -28,7 +28,7 @@ name, IDs and account.
 
 - **Built from official sources.** Each project's own ISO, with checksums and signatures checked. Hitch never hosts images.
 - **Boots on any UEFI PC**, with Secure Boot on for most systems, without touching that PC's disk.
-- **Boot-tested** on every system it offers, in other languages, on every change.
+- **Boot-tested** in a fresh UEFI PC for every system it offers, in a language other than English.
 
 | Repository | What's in it |
 |---|---|

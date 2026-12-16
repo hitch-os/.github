@@ -1,0 +1,64 @@
+name: Bug report
+description: Something in Hitch didn't work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! The more of this you fill in, the faster we can fix it.
+  - type: input
+    id: version
+    attributes:
+      label: Hitch version
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: host
+    attributes:
+      label: Your computer runs
+      options:
+        - Windows 11
+        - Windows 10
+        - Ubuntu / Debian / Mint
+        - Fedora
+        - openSUSE
+        - Arch / CachyOS
+        - Other Linux
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System you were installing
+      placeholder: "Ubuntu 26.04 LTS, Fedora 45 KDE Plasma, Windows To Go…"
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Where it was going
+      options:
+        - USB stick
+        - External SSD or HDD
+        - Internal drive
+        - Virtual disk file
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. If a drive didn't boot, say what the PC showed.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or error message
+      description: Paste any error text or log you have. It's fine to leave this empty.
+      render: text
+  - type: input
+    id: pc
+    attributes:
+      label: PC you booted the drive on (if it's a boot problem)
+      placeholder: "Lenovo ThinkPad T14 Gen 3, Secure Boot on"

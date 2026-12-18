@@ -18,8 +18,7 @@ your hardware, reporting a bug clearly or improving the wording on the website a
 
 Before you start on a pull request, reach out with your idea. Tell us what you'd like to build or fix, and include a link to your portfolio or GitHub profile so we can get to know your work.
 
-- Reach the lead, [Rakin Talukder](https://rakin-talukder.com), through his website, or
-- Open an [Idea or feature request](https://github.com/hitch-os/hitch/issues/new/choose) and mention that you'd like to work on it.
+Open an [Idea or feature request](https://github.com/hitch-os/hitch/issues/new/choose) and mention that you'd like to work on it.
 
 This saves you from building something that overlaps with work in progress, and lets us point you to the right part of the code. Small fixes like typos don't need this step.
 
@@ -44,10 +43,6 @@ cargo test --all
 Keep pull requests small and focused, and say what you tested (and on which OS). Changes that
 touch drive writing or the safety checks get an extra careful review: the system disk must never
 become a target, and the helper must re-check every target itself.
-
-## Maintainers
-
-- [Rakin Talukder](https://rakin-talukder.com), lead
 
 ## Ground rules
 

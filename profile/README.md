@@ -35,6 +35,4 @@ name, IDs and account.
 | [`hitch`](https://github.com/hitch-os/hitch) | The app, the builder, the drive helper and the boot tests (Rust, Apache-2.0) |
 | [`hitch-os.github.io`](https://github.com/hitch-os/hitch-os.github.io) | The website |
 
-Led by [Rakin Talukder](https://rakin-talukder.com).
-
 <sub>Distribution and product names are trademarks of their owners; Hitch isn't affiliated with any of them. Hitch is developed with AI assistance (Claude); all code is reviewed by the maintainers.</sub>
